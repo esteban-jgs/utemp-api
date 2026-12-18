@@ -25,7 +25,7 @@ public class SwaggerConfig {
                     " - **Assignment and Submission Management**: Simplifies tracking and feedback on assignments.\n" +
                     " - **Advanced Automated Review**: Simulated AI grading that runs asynchronously.\n" +
                     " - **Secure Credential Verification**: Employs JWT for secure data protection.\n" +
-                    " - **Real-time Notifications**: Offers alerts on deadlines and submissions.\n" +
+                    " - **Real-time Notifications**: Alerts students about new assignments and grades, and teachers about submissions.\n" +
                     " - **Pagination**: Paginated listings for every resource.\n" +
                     "Overall, the UTEMP API revolutionizes academic workflows by providing a user-friendly and secure system to enhance collaboration and educational outcomes.";
 
