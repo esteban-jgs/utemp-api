@@ -334,7 +334,6 @@ public class UserServiceImplementation extends Subject<EmailNotificationObserver
         });
     }
 
-    // todo /\
     private void updateUserFields(User existingUser, UserDTO userDTO) {
         updateFieldIfChanged(User::setName, Optional.ofNullable(userDTO.getName()), existingUser.getName(), existingUser);
         updateFieldIfChanged(User::setEmail, Optional.ofNullable(userDTO.getEmail()), existingUser.getEmail(), existingUser);
