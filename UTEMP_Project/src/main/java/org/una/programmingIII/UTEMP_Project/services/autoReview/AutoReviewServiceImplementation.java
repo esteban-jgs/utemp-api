@@ -26,7 +26,7 @@ import org.una.programmingIII.UTEMP_Project.repositories.SubmissionRepository;
 import org.una.programmingIII.UTEMP_Project.services.EmailNotificationObserver;
 
 import java.util.Map;
-import java.util.concurrent.ConcurrentHashMap;
+import java.util.SplittableRandom;
 
 /**
  * Simulated AI reviewer: once a submission's file is uploaded, it stores a preliminary grade and comment
@@ -53,9 +53,6 @@ public class AutoReviewServiceImplementation extends Subject<EmailNotificationOb
             Map.entry(9, "Excellent work."),
             Map.entry(10, "Excellent, very good work."));
 
-    // The same file always gets the same grade and comment
-    private final Map<Long, Double> fileGrades = new ConcurrentHashMap<>();
-    private final Map<Long, String> fileComments = new ConcurrentHashMap<>();
     private final SubmissionRepository submissionRepository;
     private final GradeRepository gradeRepository;
     private final NotificationRepository notificationRepository;
@@ -113,8 +110,8 @@ public class AutoReviewServiceImplementation extends Subject<EmailNotificationOb
                 .max(Long::compare)
                 .orElseThrow();
 
-        double grade = fileGrades.computeIfAbsent(fileId, id -> generateGrade());
-        String comment = fileComments.computeIfAbsent(fileId, id -> generateComment(grade));
+        double grade = generateGrade(fileId);
+        String comment = generateComment(grade);
 
         Grade savedGrade = gradeRepository.save(fillGrade(gradeEntity, submission, grade, comment));
         logger.info("Submission {} reviewed automatically with grade {}", submissionId, grade);
@@ -122,8 +119,9 @@ public class AutoReviewServiceImplementation extends Subject<EmailNotificationOb
         return savedGrade;
     }
 
-    private double generateGrade() {
-        double grade = Math.random() * (MAX_GRADE - MIN_GRADE) + MIN_GRADE;
+    // The file id is the seed, so the same file always gets the same grade, even after a restart
+    private double generateGrade(Long fileId) {
+        double grade = new SplittableRandom(fileId).nextDouble(MIN_GRADE, MAX_GRADE);
         return Math.round(grade * 10) / 10.0;
     }
 
