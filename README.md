@@ -1,4 +1,4 @@
-# UTEMP API — University Task and Evaluation Management Platform
+# UTEMP API: University Task and Evaluation Management Platform
 
 [![CI](https://github.com/esteban-jgs/utemp-api/actions/workflows/ci.yml/badge.svg)](https://github.com/esteban-jgs/utemp-api/actions/workflows/ci.yml)
 ![Java 21](https://img.shields.io/badge/Java-21-orange)
@@ -176,12 +176,12 @@ jjwt · ModelMapper · springdoc-openapi · JUnit 5 · Mockito · Testcontainers
 
 Built as the final project of the Programming III course at Universidad Nacional (Costa Rica) by:
 
-- **Esteban Javier Granados Sibaja** ([@esteban-jgs](https://github.com/esteban-jgs)) — main author of the
+- **Esteban Javier Granados Sibaja** ([@esteban-jgs](https://github.com/esteban-jgs)): main author of the
   business logic (most of the services, including the asynchronous review and the observer-based notifications) and
   of the data model: entities, DTOs, repositories and mappers. Also part of the controllers.
-- **Juan Carlos Camacho Solano** ([@JuanCaUNA](https://github.com/JuanCaUNA)) — most of the REST controllers and
+- **Juan Carlos Camacho Solano** ([@JuanCaUNA](https://github.com/JuanCaUNA)): most of the REST controllers and
   their OpenAPI documentation, JWT security configuration, Docker Compose setup and part of the services.
-- **Noemí Murillo** — the original unit test suite (entities, request/response objects and services) and part of
+- **Noemí Murillo**: the original unit test suite (entities, request/response objects and services) and part of
   the controllers.
 
 After the course, Esteban did the hardening described in this README: security fixes (credentials, JWT, file and
