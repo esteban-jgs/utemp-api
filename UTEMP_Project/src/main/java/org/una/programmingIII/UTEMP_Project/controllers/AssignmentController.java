@@ -245,8 +245,7 @@ public class AssignmentController {
                                             {
                                               "message": "Invalid data provided",
                                               "details": [
-                                                "Title must not be empty",
-                                                "Deadline must be a future date"
+                                                "Title must not be empty"
                                               ]
                                             }
                                             """
