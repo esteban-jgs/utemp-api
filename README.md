@@ -13,6 +13,10 @@ get in-app notifications on key events.
 Built with Java 21 and Spring Boot 3.3: JWT authentication with refresh tokens, permission-based access control,
 PostgreSQL with Flyway migrations, Docker Compose, and tests with JUnit 5, Mockito and Testcontainers.
 
+<p align="center">
+  <img src="docs/swagger.png" alt="Assignment endpoints in Swagger UI" width="860" />
+</p>
+
 ## Run it in 5 minutes
 
 Requirements: Docker. The login example below also uses `curl` and [`jq`](https://jqlang.github.io/jq/).
