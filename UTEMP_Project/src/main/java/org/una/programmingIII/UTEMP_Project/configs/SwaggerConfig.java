@@ -25,13 +25,11 @@ public class SwaggerConfig {
                     " - **Assignment and Submission Management**: Simplifies tracking and feedback on assignments.\n" +
                     " - **Advanced Automated Review**: Simulated AI grading that runs asynchronously.\n" +
                     " - **Secure Credential Verification**: Employs JWT for secure data protection.\n" +
-                    " - **Real-time Notifications**: Alerts students about new assignments and grades, and teachers about submissions.\n" +
-                    " - **Pagination**: Paginated listings for every resource.\n" +
-                    "Overall, the UTEMP API revolutionizes academic workflows by providing a user-friendly and secure system to enhance collaboration and educational outcomes.";
+                    " - **In-app Notifications**: Alerts students about new assignments and grades, and teachers about submissions.\n" +
+                    " - **Pagination**: Paginated listings for every resource.\n";
 
     private static final String CONTACT_NAME = "UTEMP team";
-    private static final String CONTACT_EMAIL = "utempjen@gmail.com";
-    private static final String CONTACT_URL = "https://github.com/Esteban-JGS/utemp-api";
+    private static final String CONTACT_URL = "https://github.com/esteban-jgs/utemp-api";
 
     private static final String SECURITY_SCHEME_NAME = "bearerAuth";
     private static final String SECURITY_SCHEME_TYPE = "HTTP";
@@ -57,7 +55,6 @@ public class SwaggerConfig {
     private Contact createContact() {
         return new Contact()
                 .name(CONTACT_NAME)
-                .email(CONTACT_EMAIL)
                 .url(CONTACT_URL);
     }
 
