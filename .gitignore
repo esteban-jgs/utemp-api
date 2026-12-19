@@ -4,28 +4,19 @@
 # Build output
 target/
 *.class
-*.jar
-*.war
 *.log
 *.hprof
 
 # Uploaded files written by the app at runtime
 UTEMP_Project/storage/
-UTEMP_Project/users/
 
 # IDEs
 .idea/
 *.iml
-*.iws
-*.ipr
 .vscode/
 .classpath
 .project
 .settings/
-.factorypath
-.apt_generated
-.sts4-cache/
-nbproject/private/
 
 # OS
 .DS_Store

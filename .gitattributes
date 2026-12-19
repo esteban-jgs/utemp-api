@@ -1,5 +1,2 @@
 # Store text files with LF in the repository
 * text=auto
-*.jar binary
-*.png binary
-*.pdf binary
